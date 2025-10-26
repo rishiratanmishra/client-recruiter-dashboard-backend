@@ -1,0 +1,17 @@
+export const MessageType = {
+  TEXT: 'TEXT',
+  CALL: 'CALL',
+  RICH_TEXT: 'RICH_TEXT',
+  FILE_SHARE: 'FILE_SHARE',
+  REPLY: 'REPLY',
+  FORWARD: 'FORWARD',
+};
+
+export const CallType = {
+  IN_PROGRESS: 'IN_PROGRESS',
+  ENDED: 'ENDED',
+  START: 'START',
+  MISSED: 'MISSED',
+  RECEIVED: 'RECEIVED',
+  REJECTED: 'REJECTED',
+};
